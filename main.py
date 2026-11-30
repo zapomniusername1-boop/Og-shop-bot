@@ -26,7 +26,7 @@ from aiogram.types import (
 BOT_TOKEN = os.getenv("BOT_TOKEN", "9168297495:AAGudQmZ5n7S3tXV0ImrTz4Tk-gFsmLEzQ4")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "123456789"))  # Твой цифровой Telegram ID
 
-OPERATOR_URL = os.getenv("OPERATOR_URL", "https://t.me/твой_оператор")
+OPERATOR_URL = os.getenv("OPERATOR_URL", "https://t.me/og_reviewss")
 DEFAULT_USDT_WALLET = os.getenv("USDT_WALLET", "TMNjByb99B2QzmLPNmdBj1A31iV5NKZM9A")
 DEFAULT_LTC_WALLET = os.getenv("LTC_WALLET", "LhV2UMGZKtmqwLq8GGGkbpr6v66SANmL64")
 
